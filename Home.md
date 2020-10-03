@@ -4,7 +4,7 @@ If you need a refresher on how to transfer your program onto a Micro:Bit, look [
 
 ## Micro:Bit python programming
 
-We'll be using [python to program our Micro:Bit](https://microbit.org/get-started/user-guide/python/#why-python?).  You can read about all of the Micro:Bit specific python modules and functions in [this documentation](https://microbit-micropython.readthedocs.io/en/latest/tutorials/hello.html).  Some really great [tutorials](https://microbit-challenges.readthedocs.io/en/latest/introduction/first_program.html) also show off what you can do with your Micro:Bit with python.
+We'll be using [python to program our Micro:Bit](https://microbit.org/get-started/user-guide/python/#why-python?).  You can read about all of the Micro:Bit specific python modules and functions in [this documentation](https://microbit-micropython.readthedocs.io/en/latest/tutorials/hello.html).  Some really great [tutorials](https://microbit-challenges.readthedocs.io/en/latest/introduction/first_program.html) also show off what you can do with your Micro:Bit using python.
 
 ## General python programming
 
