@@ -17,3 +17,6 @@ Want to learn more about python programming?
 
 [Dive Into Python 3](https://diveintopython3.net/) is a classic textbook for experienced programmers that are new to python.  It is free online. 
 
+## Reset your Micro:Bit to the factory program
+
+Follow [these instructions](https://support.microbit.org/support/solutions/articles/19000021613-reset-the-micro-bit-to-factory-defaults) if you want to reprogram your Micro:Bit to have the factory pre-loaded program.
