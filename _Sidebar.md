@@ -1,3 +1,7 @@
+# Main Page
+
+[Main Page](https://github.com/nsbejrFire/microbitRobot/wiki)
+
 # Programming Session Links
 
 [Session 01](session01)
