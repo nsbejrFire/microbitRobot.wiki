@@ -1,6 +1,6 @@
 # Programming Session 01
 
-Welcome to Micro:Bit programming with python!
+Welcome to Micro:Bit programming with python!  The first session is all about getting familiar with the Micro:Bit programming board and basic python programming.  
 
 # Program Code
 
