@@ -2,7 +2,7 @@
 
 If you need a refresher on how to transfer your program onto a Micro:Bit, look [here](https://microbit.org/get-started/first-steps/set-up/).  Follow [this link to the web-based python code editor](https://microbit.org/code/).
 
-## Robot
+## Robot Hardware
 
 This course uses the [Micro Maqueen Lite robot](https://www.dfrobot.com/product-1874.html) from [DFRobot](https://wiki.dfrobot.com/micro_Maqueen_for_micro_bit_SKU_ROB0148-E).  
 
