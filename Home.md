@@ -14,7 +14,7 @@ We'll be using [python to program our Micro:Bit](https://microbit.org/get-starte
 
 Want to learn more about python programming?
 
-[Code Combat](https://codecombat.com/) is a browser-based RPG game where you write python code to make your character go on an adventure. 
+[Code Combat](https://codecombat.com/) is a browser-based Role Play Game (RPG) where you write python code to make your character go on an adventure. 
  It is free to play, but you can pay to get unnecessary extras.
 
 [How to Think Like a Computer Scientist](https://runestone.academy/runestone/books/published/thinkcspy/index.html) is a **highly recommended** interactive textbook that introduces python to new programmers.  It is free and of very high quality; it is often used for introduction to programming classes in colleges.
