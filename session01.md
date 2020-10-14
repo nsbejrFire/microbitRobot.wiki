@@ -1,6 +1,16 @@
 # Programming Session 01
 
-Welcome to Micro:Bit programming with python!  The first session is all about getting familiar with the Micro:Bit programming board and basic python programming.  
+Welcome to Micro:Bit programming with python!  The first session is all about getting familiar with the Micro:Bit programming board and basic python programming.  We also cover some background about robotics in general.
+
+# Robotics Background
+
+You can learn about several early examples of "robots" [here](https://www.history.com/news/7-early-robots-and-automatons).  Some robotics professionals call these early robots, while others say they are better classified as automatons, puppets, or clockwork mechanisms.  What do you think?
+
+Robots are also a common feature in [literature](https://blog.bookstellyouwhy.com/a-brief-history-of-robots-in-literature).  
+
+You can read more about the history of robotics in literature and in reality in this [article by Wired](https://www.wired.com/story/wired-guide-to-robots/).  This [IEEE Robotics page](https://robots.ieee.org/) has a great summary of many notable robots.
+
+
 
 # Program Code
 
