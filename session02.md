@@ -9,15 +9,12 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * We then modified the code even more to make both of Maqueen's front red LEDs turn on and off like the flashing lights of an emergency vehicle in [example 03](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex03_flashing_lights.py)
 * We tried to make a program that would count on the display in [example 04](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex04_counting_hard_way.py), but it only counts as high as we type out individual instructions in the program code
 * In [example 05](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex05_counting_with_variables.py), we wrote a program that counts as long as the Micro:Bit is powered up by using a variable (a chunk of the Micro:Bit's memory).
-* We finally got Maqueen's wheels spinning in [example 06](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex06_motor_control_hard_way.py), but the command that makes the wheels spin is long, complicated, and clunky.
-* In [example 07](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex07_motor_control_with_functions.py), we wrote our own functions that handle the complexity of the i2c commands for us.  The functions are easy to use; they allow us to focus on robot motion in the rest of our code.
+* We finally got Maqueen's wheels spinning in [example 06](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex06_motor_control_hard_way.py).
 
 # Challenges for Next Week
 * Write a program that makes your Maqueen robot dance
-  * Try to use all the different motor command functions: forward(), backward(), turnLeft(), turnRight(), stop()
+  * Try to make your robot: move forward, move backward, spin left, spin right
   * Can you turn on or flash the front red LEDs in your robot's dance program?
   * The Maqueen robot has a tiny speaker that allows its Micro:Bit to [play songs](https://microbit-micropython.readthedocs.io/en/v1.0.1/tutorials/music.html).  Can you make Maqueen play its own music and dance to it?
 * Write a program to drive around a box on the ground
-  * hint: use the forward(), turnLeft(), and turnRight() functions. You'll need to figure out how long the robot should drive forward, how long it should turn, how long it should drive forward, etc...
-* Write functions called spinLeft() and spinRight() that make the robot spin in place at a user specified speed.
-  * note the turnLeft() and turnRight() functions make the robot gradually turn
+  * hint: You'll need to figure out how long the robot should drive forward, how long it should turn, then how long it should drive forward, etc...
