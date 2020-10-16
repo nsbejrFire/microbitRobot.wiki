@@ -2,6 +2,24 @@
 
 Welcome back!  In this session, we put together the Maqueen robot.  We learn how to flash Maqueen's red LEDs, use variables to keep track of information, and finally send commands to make Maqueen's wheels spin.
 
+# Variables
+
+This session introduces variables.  Variables are a way to store information, like a number, in a program.  We can later retrieve that information, modify it, or replace it.  
+
+In [example 05](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex05_counting_with_variables.py), we count by storing a number in a variable.  Then we use a `while True` loop to repeatedly add one to the number in the variable.  
+
+You can name a variable (almost) anything you want.  It is really helpful to give your variables a useful name that reminds you of the purpose of the variable.   [Example 06](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex06_motor_control_hard_way.py) has several variables in it; it wouldn't be very helpful if we named the variables `variable1`, `variable2`, and `variable3`.  Instead, we use the variable name `ADDR_MOTOR_CNTRL` to store the numerical address of the motor controller, we use `DIR_BACKWARD` to store the number associated with a "spin the wheel backward" command, and `speed` to store the number used for wheel spin speed commands.
+
+As mentioned previously, you can name a variable *almost* anything you want.  Here are the [rules](https://www.w3schools.com/python/python_variables.asp) for python variable names:
+* A variable name must start with a letter or the underscore character ( _ )
+* A variable name cannot start with a number
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+* Variable names are case-sensitive (age, Age, and AGE are three different variables)
+* A variable name cannot be a python [keyword](https://realpython.com/python-variables/#reserved-words-keywords) 
+  * The python keywords are: and, as, assert, break, class, continue, def, del, elif, else, except, finally, False, for, from, global, if, import, in, is, lambda, nonlocal, None, not, or, pass, raise, return, True, try, with, while, yield 
+  * The python keywords are special words that already have meaning for python  
+
+
 # Program Code
 All the programming exercises can be found [here](https://github.com/nsbejrFire/microbitRobot/tree/main/session_02):
 * First we reviewed the code from last week to blink an LED on the display as this week's [example 01](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex01_blink_display_led.py)
