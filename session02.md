@@ -32,7 +32,7 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 # Challenges for Next Week
 * Write a program that makes your Maqueen robot dance
   * Try to make your robot: move forward, move backward, spin left, spin right
-  * Can you turn on or flash the front red LEDs in your robot's dance program?
+  * Can you use the front red LEDs and the Micro:Bit's display to enhance your robot's dance program?
   * The Maqueen robot has a tiny speaker that allows its Micro:Bit to [play songs](https://microbit-micropython.readthedocs.io/en/v1.0.1/tutorials/music.html).  Can you make Maqueen play its own music and dance to it?
 * Write a program to drive around a box on the ground
   * hint: You'll need to figure out how long the robot should drive forward, how long it should turn, then how long it should drive forward, etc...
