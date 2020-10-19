@@ -41,7 +41,7 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * We then modified the code even more to make both of Maqueen's front red LEDs turn on and off like the flashing lights of an emergency vehicle in [example 03](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex03_flashing_lights.py)
 * We tried to make a program that would count on the display in [example 04](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex04_counting_hard_way.py), but it only counts as high as we type out individual instructions in the program code
 * In [example 05](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex05_counting_with_variables.py), we wrote a program that counts as long as the Micro:Bit is powered up by using a variable (a chunk of the Micro:Bit's memory).
-* We finally got Maqueen's wheels spinning in [example 06](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex06_motor_control_hard_way.py).  The program will say there is an error **if the robot is not switched on**.  The `i2c.write()` command only works if the robot is powered by its batteries.
+* We finally got Maqueen's wheels spinning in [example 06](https://github.com/nsbejrFire/microbitRobot/blob/main/session_02/ex06_motor_control_hard_way.py).  **The program will only run properly if the robot is switched on**.  The `i2c.write()` command only works if the robot is powered by its batteries.  A USB cable can power the Micro:Bit, but won't power the robot's motors or motor controller chip.
 
 # Challenges for Next Week
 * Write a program that makes your Maqueen robot dance
