@@ -9,5 +9,5 @@ Coming soon!
   * hint: use the `forward()`, `turnLeft()`, and `turnRight()` functions. You'll need to figure out how long the robot should drive forward, how long it should turn, then how long it should drive forward, etc...
 * Write functions called `spinLeft()` and `spinRight()` that make the robot spin in place at a user specified speed.
   * note the `turnLeft()` and `turnRight()` functions make the robot gradually turn
-* Color fading: can you write a program that gradually fades the RGB LED colors from red to green to blue and back?
-  * hint: use variables for the amount of red, green, and blue light to emit from each RGB LED.  change the variables inside the `while True` loop
+  * Try to have your robot completely circle the box and stop in roughly the same spot that it started
+
