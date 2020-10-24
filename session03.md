@@ -10,7 +10,7 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
   * [This example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex02_counting.py) shows the sequence 5, 10, 15, 20, 25, ...
   * [This example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex03_counting.py) shows the sequence 3, 10, 17, 24, 31, ...
 * We took a look at how to control NeoPixels  which requires the use of list variables
-  * Simple NeoPixel control is shown in [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex04_NeoPixel_intro.py)
+  * Simple NeoPixel control is shown in [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex04_NeoPixel_intro.py).  NeoPixel display colors are specified using  [decimal RGB color codes](https://www.rapidtables.com/web/color/RGB_Color.html).
   * Next we wrote a program that cycles through the [primary colors of light](https://micro.magnet.fsu.edu/optics/lightandcolor/primary.html) in [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex05_NeoPixel_color_change.py)
   * In [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex06_NeoPixel_color_change_with_functions.py) we made the color cycle code simpler to implement using user-defined functions
   * We briefly covered how `for` loops work in [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_03/ex07_for_loop.py)
