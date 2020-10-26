@@ -31,4 +31,6 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * Write functions called `spinLeft()` and `spinRight()` that make the robot spin in place at a user specified speed.
   * note the `turnLeft()` and `turnRight()` functions make the robot gradually turn
 
-You can upload a video for your best robot dance or your best robot driving around a box example.  Use [this link for Team 1](https://flipgrid.com/ce80dd16) or [this link for Team 2](https://flipgrid.com/8db60e41).  
+You can upload a video for your best robot dance or your best robot driving around a box example.  
+* Use [this link for Team 1](https://flipgrid.com/ce80dd16) or [this link for Team 2](https://flipgrid.com/8db60e41).  
+* Your username is: First_name.Last_name
