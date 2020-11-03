@@ -27,6 +27,7 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * Make your robot follow the circular path **backwards**
   * hint: you'll need to redo the decision logic in the while loop
 
-You can upload a video for your fastest robot line following run and your best robot backwards line following. Uploading video will make you eligible to win a special end of season prize!  
-* FlipGrid links will be updated here soon  
+You can upload a video for your fastest robot line following run and/or your best robot backwards line following. Uploading video will make you eligible to win a special end of season prize!  
+* [FlipGrid link for Team 1](https://flipgrid.com/ec3f79ec)
+* [FlipGrid link for Team 2](https://flipgrid.com/df0424f2)
 * Your username is: First_name.Last_name
