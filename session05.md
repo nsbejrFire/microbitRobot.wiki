@@ -18,7 +18,16 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 
 # Challenges for Next Week
 
-* 
+The GamePad has more than just a joystick on it.  Take a look at [this example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_05/ex08_gamepad_button_read.py) to learn how to read from the GamePad's colored buttons.  Using the `pinX.read_digital()` instruction returns 1 if the corresponding button hasn't been pushed, but once the button has been pushed the `pinX.read_digital()` instruction returns 0 even after the button is no longer pushed!  These are sometimes called "programmable buttons" and they need to be reset after the button press has been detected.  The example shows how to do this.
+
+Challenges:
+* Expand the code from [ex07_radio_gamepad_no_display.py](https://github.com/nsbejrFire/microbitRobot/blob/main/session_05/ex07_radio_gamepad_no_display.py) and [ex06_radio_maqueen_control.py example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_05/ex06_radio_maqueen_control.py) so that pressing the GamePad's A button (left trigger) makes the Maqueen robot play a song.
+  * Hint: make the message buffer larger by one byte.  Have the GamePad's program send a number in the new buffer byte each time through its while loop to indicate if the A button has been pressed.  Then have the Maqueen robot's program check that byte of the buffer to trigger playing a song.
+  * Hint: check the hints in the challenges from [Session 03](https://github.com/nsbejrFire/microbitRobot/wiki/session03) to see how to program the Micro:Bit to play a song while also continuing with other parts of its code.
+  * Can you change the programs so that pressing the GamePad's B button (right trigger) changes which song to play?  Perhaps you could show the selected song name on the GamePad's Micro:Bit's display.
+* Expand the code from [ex07_radio_gamepad_no_display.py](https://github.com/nsbejrFire/microbitRobot/blob/main/session_05/ex07_radio_gamepad_no_display.py) and [ex06_radio_maqueen_control.py example](https://github.com/nsbejrFire/microbitRobot/blob/main/session_05/ex06_radio_maqueen_control.py) so that pushing a colored button on the GamePad makes the Maqueen robot turn on its NeoPixels to the corresponding color.
+  * Hint: make the message buffer larger by one byte.  Have the GamePad's program send a number in the new buffer byte each time through its while loop to indicate if (and which) colored button was pressed.  Then have the Maqueen robot's program check that byte of the buffer to see which (if any) color should be displayed on its NeoPixels.
+  * Hint: we learned a lot about NeoPixels in [Session 03](https://github.com/nsbejrFire/microbitRobot/wiki/session03) if you want to refresh your memory about how to use them.
 
 You can upload a video showing off the extra features you implement for remote control. Uploading video will make you eligible to win a special end of season prize!  
 * FlipGrid links coming soon!
