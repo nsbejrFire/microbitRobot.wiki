@@ -28,3 +28,13 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * An animation is a sequence of images that give the appearance of motion.  [This page](https://microbit-micropython.readthedocs.io/en/v1.0.1/tutorials/images.html#animation) talks about how to make your own animation.  
   * Can you make an animation of a face sticking its tongue in and out of its mouth?  
   * Can you make an animation of raindrops falling?
+  * Can you come up with a different animation idea?
+
+You can upload a video of your favorite animation. Uploading video will make you eligible to win a special end of season prize!
+* Your username is: First_name.Last_name
+* [FlipGrid link for Team 3](https://flipgrid.com/1ce33727)
+* [FlipGrid link for Team 4](https://flipgrid.com/711f708a)
+* [FlipGrid link for Team 5](https://flipgrid.com/f2f2e625)
+
+
+
