@@ -48,6 +48,7 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
   * Try to make your robot: move forward, move backward, spin left, spin right
   * Can you use the front red LEDs and the Micro:Bit's display to enhance your robot's dance program?
   * The Maqueen robot has a tiny speaker that allows its Micro:Bit to [play songs](https://microbit-micropython.readthedocs.io/en/v1.0.1/tutorials/music.html).  Can you make Maqueen play its own music and dance to it?
+    * hint: `music.play(music.WAWAWAWAA)` will first play then entire "song" before allowing other instructions to be performed; this is called a **blocking** function since it blocks other instructions from happening until the blocking function has completed its task.  You can instead use the optional `wait` argument like this `music.play(music.WAWAWAWAA,wait=False)` to allow your program to do other instructions **while** the "song" is playing
 * Write a program to drive around a box on the ground
   * hint: You'll need to figure out how long the robot should drive forward, how long it should turn, then how long it should drive forward, etc...
   * Try to have your robot completely circle the box and stop in roughly the same spot that it started
