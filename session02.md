@@ -51,3 +51,10 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 * Write a program to drive around a box on the ground
   * hint: You'll need to figure out how long the robot should drive forward, how long it should turn, then how long it should drive forward, etc...
   * Try to have your robot completely circle the box and stop in roughly the same spot that it started
+
+You can upload a video for your best robot dance or your best robot driving around a box example. Uploading video(s) will make you eligible to win a special end of season prize!
+
+* Your username is: First_name.Last_name
+* [FlipGrid link for Team 3]()
+* [FlipGrid link for Team 4]()
+* [FlipGrid link for Team 5]()
