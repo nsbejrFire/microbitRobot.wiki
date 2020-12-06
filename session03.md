@@ -32,5 +32,9 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
   * note the `turnLeft()` and `turnRight()` functions make the robot gradually turn
 
 You can upload a video for your best robot dance or your best robot driving around a box example.  
-* Use [this link for Team 1](https://flipgrid.com/ce80dd16) or [this link for Team 2](https://flipgrid.com/8db60e41).  
 * Your username is: First_name.Last_name
+* [FlipGrid link for Team 1](https://flipgrid.com/ce80dd16)
+* [FlipGrid link for Team 2](https://flipgrid.com/8db60e41)
+* [FlipGrid link for Team 3](https://flipgrid.com/59255198)
+* [FlipGrid link for Team 4](https://flipgrid.com/6802d46f)
+* [FlipGrid link for Team 5](https://flipgrid.com/fee280c6)
