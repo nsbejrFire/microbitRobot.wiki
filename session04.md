@@ -28,6 +28,10 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
   * hint: you'll need to redo the decision logic in the while loop
 
 You can upload a video for your fastest robot line following run and/or your best robot backwards line following. Uploading video will make you eligible to win a special end of season prize!  
+* Your username is: First_name.Last_name
 * [FlipGrid link for Team 1](https://flipgrid.com/ec3f79ec)
 * [FlipGrid link for Team 2](https://flipgrid.com/df0424f2)
-* Your username is: First_name.Last_name
+* [FlipGrid link for Team 3](https://flipgrid.com/cb3d337a)
+* [FlipGrid link for Team 4](https://flipgrid.com/22ae31b0)
+* [FlipGrid link for Team 5](https://flipgrid.com/bfdf93eb)
+ 
