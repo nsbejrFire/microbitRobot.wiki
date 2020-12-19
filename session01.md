@@ -32,6 +32,8 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 
 You can upload a video of your favorite animation. Uploading video will make you eligible to win a special end of season prize!
 * Your username is: First_name.Last_name
+* [FlipGrid link for Team 1](https://flipgrid.com/7558da02)
+* [FlipGrid link for Team 2](https://flipgrid.com/ca417d1f)
 * [FlipGrid link for Team 3](https://flipgrid.com/1ce33727)
 * [FlipGrid link for Team 4](https://flipgrid.com/711f708a)
 * [FlipGrid link for Team 5](https://flipgrid.com/f2f2e625)
