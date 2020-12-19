@@ -30,7 +30,6 @@ Challenges:
   * Hint: we learned a lot about NeoPixels in [Session 03](https://github.com/nsbejrFire/microbitRobot/wiki/session03) if you want to refresh your memory about how to use them.
 
 You can upload a video showing off the extra features you implement for remote control. Uploading video will make you eligible to win a special end of season prize!  
-* FlipGrid links coming soon!
 * Your username is: First_name.Last_name
 * [FlipGrid link for Team 1](https://flipgrid.com/500ef400)
 * [FlipGrid link for Team 2](https://flipgrid.com/12b7fa54)
