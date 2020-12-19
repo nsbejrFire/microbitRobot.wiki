@@ -56,6 +56,8 @@ All the programming exercises can be found [here](https://github.com/nsbejrFire/
 You can upload a video for your best robot dance or your best robot driving around a box example. Uploading video(s) will make you eligible to win a special end of season prize!
 
 * Your username is: First_name.Last_name
+* [FlipGrid link for Team 1](https://flipgrid.com/b4658f34)
+* [FlipGrid link for Team 2](https://flipgrid.com/207571ef)
 * [FlipGrid link for Team 3](https://flipgrid.com/0ab5a82d)
 * [FlipGrid link for Team 4](https://flipgrid.com/b807c9e2)
 * [FlipGrid link for Team 5](https://flipgrid.com/6808ac51)
