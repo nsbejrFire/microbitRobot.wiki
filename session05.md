@@ -32,3 +32,8 @@ Challenges:
 You can upload a video showing off the extra features you implement for remote control. Uploading video will make you eligible to win a special end of season prize!  
 * FlipGrid links coming soon!
 * Your username is: First_name.Last_name
+* [FlipGrid link for Team 1](https://flipgrid.com/500ef400)
+* [FlipGrid link for Team 2](https://flipgrid.com/12b7fa54)
+* [FlipGrid link for Team 3](https://flipgrid.com/0862dede)
+* [FlipGrid link for Team 4](https://flipgrid.com/c8ee3032)
+* [FlipGrid link for Team 5](https://flipgrid.com/60661370)
